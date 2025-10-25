@@ -1,0 +1,12 @@
+<section class="login-container">
+<h2>Iniciar sesión</h2>
+<p>Simulación de login. Presiona el botón para entrar.</p>
+@if(!loginService.isLogged){
+<button (click)="changeState()">Entrar</button>
+}
+@else {
+<button (click)="changeState()">Salir</button>
+}
+
+</section>
+

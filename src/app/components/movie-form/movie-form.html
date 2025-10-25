@@ -1,0 +1,26 @@
+<section class="form-container">
+<h2>Cargar nueva película</h2>
+<form [formGroup]="form" (ngSubmit)="submit()">
+<div class="form-group">
+<label for="title">Título</label>
+<input formControlName="title" id="title" type="text">
+@if(form.controls.title.invalid &&  form.controls.title.touched){
+<small>Debe tener al menos 3 caracteres</small>
+}
+</div>
+<div class="form-group">
+<label for="description">Descripción</label>
+<textarea formControlName="description" id="description" rows="4"></textarea>
+@if(form.controls.description.invalid &&  form.controls.description.touched){
+<small>Este campo es obligatorio</small>
+}
+</div>
+<div class="form-group">
+<label for="duration">Duración (min)</label>
+<input formControlName="duration" id="duration" type="number">
+</div>
+<div class="form-actions">
+<button type="submit" [disabled]="form.invalid">Guardar Película</button>
+</div>
+</form>
+</section>

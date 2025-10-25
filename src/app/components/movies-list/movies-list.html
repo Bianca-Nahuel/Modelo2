@@ -1,0 +1,11 @@
+<section class="movies-list">
+<h2>Películas cargadas</h2>
+<div class="list">
+@for (movie of movies(); track movie.id) {
+<article class="movie-card" (click)="navigateToDetail(movie.id)">
+<h3>{{movie.title}}</h3>
+</article>
+}
+<!-- Ejemplo de estructura -->
+</div>
+</section>

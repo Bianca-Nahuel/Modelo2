@@ -1,0 +1,10 @@
+
+/* --- Detalle --- */
+.movie-detail {
+background-color: white;
+border-radius: 8px;
+padding: 2rem;
+max-width: 700px;
+margin: 2rem auto;
+box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
